@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    padding: 20px;
+    place-content: center;
+    justify-items: center;
+    background-color: #00999e;
+}
+
+nav ul{
+    display:flex;
+    gap: 20px;
+    list-style: none;
+    color: #ffff;
+}
+
+
+section{
+    padding: 40px auto;
+}
+section h2{
+    text-align: center;
+    font-size: x-large;
+    font-family: 'Poppins', sans-serif;
+    line-height: 2.3em;
+}
+section p{
+    text-align: center;
+    padding: 20px;
+    line-height:2.3em;
+    
+}
